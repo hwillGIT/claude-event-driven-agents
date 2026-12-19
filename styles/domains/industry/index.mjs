@@ -11,6 +11,7 @@ const modules = [
   './industry-legal.mjs',
   './industry-tech.mjs',
   './industry-retail.mjs',
+  './industry-underwriting.mjs',
 ];
 
 for (const path of modules) {
