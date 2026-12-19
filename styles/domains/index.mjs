@@ -22,6 +22,9 @@ import './domain-journey.mjs';
 import './domain-iceberg.mjs';
 import './domain-market.mjs';
 
+// Industry-specific domains
+import './industry/index.mjs';
+
 // Re-export the API
 export {
   getDomain,
